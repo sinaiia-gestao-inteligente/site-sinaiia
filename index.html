@@ -1,11 +1,13 @@
 <!doctype html>
 <html lang="pt-BR">
-<head><meta property="og:title" content="SINAI · Gestão Inteligente"><meta property="og:description" content="Automação com IA para empresas"><meta property="og:image" content="https://sinaiia.com.br/og.png"><meta property="og:url" content="https://sinaiia.com.br"><meta name="twitter:card" content="summary_large_image">
+<head><meta property="og:title" content="SINAI · Gestão Inteligente"><meta property="og:description" content="Automatizamos processos, conectamos setores e implementamos IA para atender, vender e operar melhor."><meta property="og:image" content="https://www.sinaiia.com.br/og.png"><meta property="og:url" content="https://www.sinaiia.com.br/"><meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta name="twitter:card" content="summary_large_image">
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light" />
 <meta name="description" content="SINAI: automação com inteligência artificial para empresas. CRM, agentes de IA, automação de processos, sites, vídeos de IA e tráfego. Sua empresa na nova geração de negócios." />
 <link rel="icon" type="image/png" href="/img/favicon.ab8aa190.png" />
+<link rel="canonical" href="https://www.sinaiia.com.br/" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","@id":"https://www.sinaiia.com.br/#empresa","name":"SINAI","alternateName":"SINAI · Gestão Inteligente","url":"https://www.sinaiia.com.br/","logo":"https://www.sinaiia.com.br/img/favicon.ab8aa190.png","image":"https://www.sinaiia.com.br/og.png","description":"Automação com inteligência artificial para empresas: automação de processos, agentes de IA no WhatsApp, CRM e funil de vendas, sites, vídeos com IA, redes sociais e tráfego pago, conectados no SINAI OS.","telephone":"+55 47 98803-5252","address":{"@type":"PostalAddress","addressLocality":"Florianópolis","addressRegion":"SC","addressCountry":"BR"},"areaServed":{"@type":"Country","name":"Brasil"},"knowsAbout":["Automação de processos","Inteligência artificial","Agentes de IA","CRM","Funil de vendas","Tráfego pago","Gestão de redes sociais"]}</script>
 <title>SINAI · Automação com IA para empresas</title>
 <link rel="preload" as="image" href="/img/logo-sinai-branco.efa0f50d.png" fetchpriority="high" />
 <link rel="preload" as="image" href="/img/logo-sinai-escuro.4bdeeef3.png" />
@@ -20,6 +22,11 @@
     --line:#e2e7f1; --line-dark:rgba(255,255,255,.12);
     --blue:#1d6ff2; --blue-2:#38b6ff; --blue-deep:#0b4fd6;
     --grad:linear-gradient(100deg,#0b4fd6 0%,#1d7bff 45%,#38c6ff 100%);
+    /* Fundo de botão e selo com texto branco: termina no azul, não no
+       ciano, para o texto ficar legível (contraste 4,5:1 ou mais). */
+    --grad-btn:linear-gradient(100deg,#0b4fd6 0%,#1764e8 60%,#1d6ff2 100%);
+    /* Destaque em texto sobre fundo claro: azul forte, nunca azul clarinho. */
+    --grad-claro:linear-gradient(100deg,#0b4fd6 0%,#1d6ff2 100%);
     --green:#16a34a; --green-bg:#e7f7ee;
     --radius:20px;
     --shadow:0 20px 50px -18px rgba(6,20,60,.22);
@@ -33,6 +40,9 @@
   button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]),textarea{min-height:44px}
   .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
   .grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .sectors-head h2 .grad-text{background:var(--grad-claro);-webkit-background-clip:text;background-clip:text;color:transparent}
+  /* No navy da hero, o gradiente começa num azul que aparece (5:1). */
+  .hero h1 .grad-text{background:linear-gradient(100deg,#1d7bff 0%,#2a9dff 45%,#38c6ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
 
   /* Menu superior: começa transparente sobre a hero escura, com o logo
      branco igual ao do rodapé; ao rolar, vira o menu fixo claro de sempre.
@@ -101,7 +111,7 @@
 
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;cursor:pointer;font-family:"Inter",sans-serif;font-weight:700;font-size:15.5px;border-radius:12px;padding:13px 24px;border:1px solid transparent;transition:transform .15s ease, box-shadow .15s ease, background .15s ease;min-height:50px;text-align:center}
   .btn:active{transform:scale(.98)}
-  .btn-primary{background:var(--grad);background-repeat:no-repeat;background-origin:border-box;color:#fff;box-shadow:0 12px 28px -10px rgba(29,111,242,.55)}
+  .btn-primary{background:var(--grad-btn);background-repeat:no-repeat;background-origin:border-box;color:#fff;box-shadow:0 12px 28px -10px rgba(29,111,242,.55)}
   .btn-primary:hover{box-shadow:0 16px 34px -10px rgba(29,111,242,.65)}
   .btn-dark{background:var(--ink);color:#fff}
   .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
@@ -321,7 +331,7 @@
      de respiro para não encostar na linha de cima. */
   .why-head h2{color:var(--ink);font-size:clamp(1.9rem,4.8vw,3.55rem);font-weight:900;text-transform:uppercase;letter-spacing:-.025em;line-height:1.22}
   .why-head h2 .tline{display:block}
-  .why-head h2 .grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .why-head h2 .grad-text{background:var(--grad-claro);-webkit-background-clip:text;background-clip:text;color:transparent}
   .why-lead{color:#46536e;font-size:clamp(1.08rem,1.7vw,1.22rem);line-height:1.65;margin-top:20px;max-width:46rem}
   .why-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;padding:6px clamp(22px,5vw,60px) clamp(30px,4vw,44px)}
   .why-item{display:flex;gap:18px;align-items:flex-start;padding:34px 42px 34px 0}
@@ -534,7 +544,7 @@
      escala, line-height 1.22 para o acento do Ó não encostar na linha
      de cima. Branco sobre o azul vivo, com os destaques abaixo. */
   .services-head{max-width:1020px;margin-bottom:48px}
-  .services-head .tag{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.38);box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}
+  .services-head .tag{background:rgba(4,20,70,.24);color:#fff;border:1px solid rgba(255,255,255,.38);box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}
   .services-head h2{color:#fff;font-size:clamp(1.9rem,4.8vw,3.55rem);font-weight:900;text-transform:uppercase;letter-spacing:-.025em;line-height:1.22}
   .services-head h2 .tline{display:block}
   .services-head h2 .grad-text{background:linear-gradient(100deg,#7ce7ff 0%,#a5e0ff 52%,#e2f8ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -559,7 +569,7 @@
      flutua sobre o canto inferior da foto. */
   .area-head{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr) clamp(280px,36%,420px);column-gap:22px;align-items:stretch;cursor:pointer;-webkit-tap-highlight-color:transparent}
   .area-num{font-family:"Inter",sans-serif;font-weight:800;font-size:.82rem;letter-spacing:.1em;color:var(--blue-deep);background:#e8f1fe;border:1px solid #d3e3fb;border-radius:999px;padding:7px 13px;height:fit-content;justify-self:start;margin:calc(clamp(24px,3.4vw,36px) + 8px) 0 0 clamp(24px,3.4vw,36px);transition:background .35s ease,color .35s ease,border-color .35s ease}
-  .area.open .area-num{background:var(--grad);color:#fff;border-color:transparent}
+  .area.open .area-num{background:var(--grad-btn);color:#fff;border-color:transparent}
   .area-main{min-width:0;padding:clamp(24px,3.4vw,36px) 0}
   .area-photo{position:relative;margin:0;overflow:hidden;background:linear-gradient(160deg,#dbe9fd,#eef4fe)}
   .area-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(1.05) contrast(1.02);transition:transform .8s cubic-bezier(.3,.8,.3,1)}
@@ -581,7 +591,7 @@
      ele não aumenta a altura do card. Aberto, vira "Fechar" em
      branco com a seta para cima. No celular, entra no fluxo embaixo
      do texto, em largura total (ver regra de 640px). */
-  .area-more{position:absolute;right:22px;bottom:22px;z-index:2;appearance:none;border:1px solid rgba(255,255,255,.5);background:var(--grad);box-shadow:0 16px 32px -12px rgba(4,25,90,.65),inset 0 1px 0 rgba(255,255,255,.35);min-height:48px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 21px;cursor:pointer;color:#fff;font-family:"Inter",sans-serif;font-weight:800;font-size:15px;letter-spacing:-.01em;transition:transform .2s ease,box-shadow .2s ease,background-color .25s ease,color .25s ease}
+  .area-more{position:absolute;right:22px;bottom:22px;z-index:2;appearance:none;border:1px solid rgba(255,255,255,.5);background:var(--grad-btn);box-shadow:0 16px 32px -12px rgba(4,25,90,.65),inset 0 1px 0 rgba(255,255,255,.35);min-height:48px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 21px;cursor:pointer;color:#fff;font-family:"Inter",sans-serif;font-weight:800;font-size:15px;letter-spacing:-.01em;transition:transform .2s ease,box-shadow .2s ease,background-color .25s ease,color .25s ease}
   .area-more svg{width:18px;height:18px;flex:none;transition:transform .35s cubic-bezier(.3,.8,.3,1)}
   @media (hover:hover){ .area-more:hover{transform:translateY(-2px);box-shadow:0 20px 38px -12px rgba(4,25,90,.7),inset 0 1px 0 rgba(255,255,255,.35)} }
   .area-more:focus-visible{outline:2px solid #fff;outline-offset:3px;box-shadow:0 0 0 5px rgba(11,79,214,.55)}
@@ -610,7 +620,7 @@
   #servicos .icon-chip{box-shadow:0 12px 24px -12px rgba(29,111,242,.65)}
   .mini-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px}
   #servicos .mini-tags span{background:#eef3fc;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:12.5px;font-weight:700;color:#33415e}
-  #servicos .mini-tags span.on{background:var(--grad);color:#fff;border-color:transparent}
+  #servicos .mini-tags span.on{background:var(--grad-btn);color:#fff;border-color:transparent}
   /* Produto premium em painel navy, o fecho da seção, para destacar
      que ele acopla Gestão, Marketing e Vendas e atua em todas as
      áreas da empresa. Fechado, mostra título, descrição, a pílula
@@ -628,7 +638,7 @@
   .area-premium:has(>.area-head:hover){box-shadow:0 38px 74px -30px rgba(3,16,54,.76),0 18px 52px -14px rgba(56,182,255,.66),inset 0 1px 0 rgba(255,255,255,.16)}
   /* Estrela e "04" no mesmo item: pílula vertical em gradiente,
      número embaixo da estrela, no padrão dos 01/02/03. */
-  .area-premium .premium-badge{background:var(--grad);color:#fff;border-color:transparent;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:10px 14px 8px;border-radius:18px;box-shadow:0 12px 26px -10px rgba(56,182,255,.85),inset 0 1px 0 rgba(255,255,255,.35)}
+  .area-premium .premium-badge{background:var(--grad-btn);color:#fff;border-color:transparent;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:10px 14px 8px;border-radius:18px;box-shadow:0 12px 26px -10px rgba(56,182,255,.85),inset 0 1px 0 rgba(255,255,255,.35)}
   .area-premium .premium-badge svg{width:16px;height:16px}
   .area-premium .premium-num{font-size:.74rem;font-weight:800;letter-spacing:.1em;line-height:1}
   .premium-tag{display:inline-flex;align-items:center;gap:8px;font-family:"Inter",sans-serif;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#7ce7ff;margin-bottom:10px}
@@ -702,14 +712,14 @@
   .plat-nav .plat-mod{cursor:default;color:#8fa5c9}
   .plat-nav svg{width:17px;height:17px;flex:none;opacity:.85}
   .plat-nav button:hover{background:rgba(255,255,255,.07);color:#fff}
-  .plat-nav button.on{background:var(--grad);color:#fff;box-shadow:0 10px 22px -10px rgba(29,111,242,.8)}
+  .plat-nav button.on{background:var(--grad-btn);color:#fff;box-shadow:0 10px 22px -10px rgba(29,111,242,.8)}
   .plat-nav .plat-badge{margin-left:auto;background:rgba(56,182,255,.22);color:#a5e0ff;font-size:11px;font-weight:800;border-radius:999px;padding:2px 8px}
   .plat-nav button.on .plat-badge{background:rgba(255,255,255,.25);color:#fff}
   .plat-side-foot{margin-top:auto;padding:12px 10px 2px;border-top:1px solid rgba(165,224,255,.16);font-size:11.5px;color:#7e93bd;line-height:1.5}
   .plat-main{padding:18px;min-width:0}
   .plat-tabs{display:none;gap:6px;margin-bottom:14px;flex-wrap:wrap}
   .plat-tabs button{flex:1 1 auto;background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 10px;font:inherit;font-size:13px;font-weight:700;color:var(--muted);cursor:pointer;min-height:42px;white-space:nowrap}
-  .plat-tabs button.on{background:var(--grad);border-color:transparent;color:#fff}
+  .plat-tabs button.on{background:var(--grad-btn);border-color:transparent;color:#fff}
   .plat-view{display:none}
   .plat-view.on{display:block;animation:platIn .45s ease-out both}
   @keyframes platIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
@@ -970,7 +980,7 @@
   /* Controles abaixo da galeria: dica, progresso e setas. */
   .sector-bar{display:flex;align-items:center;gap:22px;margin-top:16px}
   .sector-hint{display:inline-flex;align-items:center;gap:9px;color:var(--muted);font-size:.92rem;font-weight:700;white-space:nowrap;transition:opacity .4s ease}
-  .sector-hint .hint-arr{color:var(--blue);font-weight:900;animation:sectorNudge 1.8s ease-in-out infinite}
+  .sector-hint .hint-arr{color:var(--blue-deep);font-weight:900;animation:sectorNudge 1.8s ease-in-out infinite}
   .sector-bar.touched .sector-hint{opacity:.45}
   .sector-bar.touched .hint-arr{animation:none}
   @keyframes sectorNudge{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}
@@ -979,7 +989,7 @@
   .sector-nav{display:flex;gap:8px;flex:none}
   .sector-btn{width:50px;height:50px;min-height:50px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--blue-deep);cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 22px -14px rgba(6,32,90,.35);transition:transform .2s ease,border-color .2s ease,background .2s ease,color .2s ease,opacity .2s ease}
   .sector-btn svg{width:20px;height:20px}
-  .sector-btn:hover:not(:disabled){border-color:transparent;background:var(--grad);color:#fff;transform:translateY(-2px)}
+  .sector-btn:hover:not(:disabled){border-color:transparent;background:var(--grad-btn);color:#fff;transform:translateY(-2px)}
   .sector-btn:active:not(:disabled){transform:scale(.96)}
   .sector-btn:disabled{opacity:.32;cursor:default;box-shadow:none}
   @media(max-width:760px){
@@ -1004,7 +1014,7 @@
   .contact-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(36px,5vw,64px);align-items:center}
   .contact-copy h2{font-size:clamp(2.85rem,6.8vw,5.35rem);font-weight:900;text-transform:uppercase;letter-spacing:-.03em;line-height:1.07}
   .contact-copy h2 .tline{display:block}
-  .contact-copy h2 .mark-text{display:inline-block;background:linear-gradient(100deg,#1d7bff,#38c6ff);color:#fff;padding:.1em .22em .04em;line-height:1}
+  .contact-copy h2 .mark-text{display:inline-block;background:var(--grad-btn);color:#fff;padding:.1em .22em .04em;line-height:1}
   .contact-copy>p{color:#b7c4de;font-size:clamp(1.05rem,1.6vw,1.18rem);line-height:1.68;margin-top:30px;max-width:30rem}
   form.lead{background:#fff;color:var(--text);border-radius:26px;padding:30px;box-shadow:0 40px 80px -30px rgba(0,0,0,.55)}
   form.lead h3{font-size:1.3rem;margin-bottom:4px}
@@ -1014,7 +1024,7 @@
   .f-field{display:grid;gap:6px}
   .f-field.full{grid-column:1/-1}
   .f-field label{font-weight:700;font-size:.9rem}
-  .f-field input,.f-field textarea{font:inherit;font-size:15.5px;border:1.5px solid var(--line);border-radius:12px;padding:11px 13px;background:#fff;width:100%}
+  .f-field input,.f-field textarea{font:inherit;font-size:16px;border:1.5px solid var(--line);border-radius:12px;padding:11px 13px;background:#fff;width:100%}
   .f-field textarea{min-height:76px;resize:vertical}
   .f-field input:focus,.f-field textarea:focus{outline:2px solid var(--blue-2);border-color:transparent}
   form.lead .btn{width:100%;margin-top:18px}
@@ -1022,7 +1032,8 @@
   .form-fine:empty{display:none}
   /* Botão de envio no verde do WhatsApp, com o ícone, para a pessoa
      entender que a mensagem segue para o WhatsApp. */
-  .btn-whats{background:linear-gradient(100deg,#0e7c66,#1faa59);color:#fff;box-shadow:0 12px 28px -10px rgba(18,140,126,.55)}
+  .f-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+  .btn-whats{background:linear-gradient(100deg,#0e7c66,#15803d);color:#fff;box-shadow:0 12px 28px -10px rgba(18,140,126,.55)}
   .btn-whats:hover{box-shadow:0 16px 34px -10px rgba(18,140,126,.65)}
   .btn-whats svg{width:22px;height:22px;flex:none}
   @media(max-width:940px){
@@ -1113,7 +1124,7 @@
       <span class="brand-logo"><img class="logo-on-light" src="/img/logo-sinai-escuro.4bdeeef3.png" width="1577" height="254" alt="SINAI IA" /><img class="logo-on-dark" src="/img/logo-sinai-branco.efa0f50d.png" width="1577" height="254" alt="" aria-hidden="true" /></span>
       <span class="brand-tag" aria-hidden="true">Gestão<br />Inteligente</span>
     </a>
-    <a class="btn btn-primary btn-sm nav-cta" href="#diagnostico"><span class="cta-full">Entre em contato conosco</span><span class="cta-short">Entre em contato conosco</span></a>
+    <a class="btn btn-primary btn-sm nav-cta" href="#diagnostico"><span class="cta-full">Falar no WhatsApp</span><span class="cta-short">Falar no WhatsApp</span></a>
   </div>
 </header>
 
@@ -1123,10 +1134,10 @@
   <div class="hero">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <h1><span class="line">EMPRESA INTELIGENTE</span><span class="line">GESTÃO EFICIENTE</span><span class="line grad-text">DINHEIRO NO CAIXA</span></h1>
+        <h1><span class="line">EMPRESA INTELIGENTE</span> <span class="line">GESTÃO EFICIENTE</span> <span class="line grad-text">DINHEIRO NO CAIXA</span></h1>
         <p class="sub">Automatizamos processos, conectamos setores e implementamos IA para atender, vender e operar melhor. Menos custos, mais resultados. <strong>Chega de gastar tempo e dinheiro com processos manuais, a nova geração de empresas chegou.</strong></p>
         <div class="hero-ctas">
-          <a class="btn btn-primary" href="#diagnostico">ENTRE EM CONTATO CONOSCO</a>
+          <a class="btn btn-primary" href="#diagnostico">FALAR COM A EQUIPE NO WHATSAPP</a>
         </div>
       </div>
 
@@ -1476,11 +1487,11 @@
             <span class="area-num premium-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.4L12 17.4l-5.8 3-1.1-6.4L.4 9.4l6.5-.9z"/></svg><span class="premium-num">04</span></span>
             <div class="area-main">
               <h3 id="area-premium-title">Solução completa para o seu negócio</h3>
-              <p>Gestão, Marketing e Vendas acoplados em uma operação só, com uma plataforma completa, personalizada para as necessidades da empresa e abrangendo todas as áreas. Contrate um, dois ou os três juntos, conectados do primeiro contato à decisão.</p>
+              <p>Gestão, Marketing e Vendas acoplados em uma operação só, com o SINAI OS, uma plataforma completa, personalizada para as necessidades da empresa e abrangendo todas as áreas. Contrate um, dois ou os três juntos, conectados do primeiro contato à decisão.</p>
               <div class="premium-actions">
                 <span class="premium-areas"><i aria-hidden="true"></i>Todas as áreas da sua empresa 100% conectadas</span>
               </div>
-              <button type="button" class="area-more" data-area-toggle aria-expanded="false" aria-controls="area-premium-panel" aria-label="Abrir sua central personalizada"><span data-area-more-label>Sua central personalizada</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+              <button type="button" class="area-more" data-area-toggle aria-expanded="false" aria-controls="area-premium-panel" aria-label="Conhecer o SINAI OS"><span data-area-more-label>Conheça o SINAI OS</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
             </div>
             <figure class="area-photo photo-premium"><img src="/img/area-premium.e227a965.jpg" alt="Equipe acompanhando dashboards e indicadores de gestão em monitores e em uma tela grande, em uma sala azul" width="900" height="600" decoding="async" /></figure>
           </div>
@@ -1499,7 +1510,7 @@
                   </div>
                   <div class="plat-body">
                     <aside class="plat-side">
-                      <div class="plat-brand">SIN<span>AI</span><sup>IA</sup><small>Central da operação</small></div>
+                      <div class="plat-brand">SIN<span>AI</span><sup>IA</sup><small>SINAI OS</small></div>
                       <nav class="plat-nav" aria-label="Áreas da plataforma">
                         <button type="button" class="on" data-plat-nav="geral" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg>Visão geral</button>
                         <span class="plat-mod"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c.8-3.2 3.2-5 6-5s5.2 1.8 6 5M16 5.5a3.5 3.5 0 0 1 0 6M18.5 15.4c1.6.7 2.7 2.2 3.1 4.6"/></svg>Clientes<span class="plat-badge">1.284</span></span>
@@ -1741,7 +1752,7 @@
                             <h6>Vencendo nos próximos dias</h6>
                             <p class="p-sub">Cobrança lembrada automaticamente, sem constrangimento.</p>
                             <div class="p-list">
-                              <div class="p-row"><span class="p-ava o">R.</span><span class="tx"><b>Mensalidade do plano completo</b><span>Vence hoje · lembrete enviado</span></span><span class="p-money">R$ 2.490</span></div>
+                              <div class="p-row"><span class="p-ava o">R.</span><span class="tx"><b>Mensalidade · contrato anual</b><span>Vence hoje · lembrete enviado</span></span><span class="p-money">R$ 2.490</span></div>
                               <div class="p-row"><span class="p-ava">P.</span><span class="tx"><b>Parcela 3 de 6 do projeto</b><span>Vence amanhã</span></span><span class="p-money">R$ 4.800</span></div>
                               <div class="p-row"><span class="p-ava g">L.</span><span class="tx"><b>Assinatura mensal</b><span>Vence em 3 dias · débito automático</span></span><span class="p-money">R$ 1.290</span></div>
                             </div>
@@ -1751,10 +1762,10 @@
                           <h6>Cobranças recentes</h6>
                           <p class="p-sub">Cada pagamento registrado, conciliado e com status claro.</p>
                           <div class="p-list">
-                            <div class="p-row"><span class="p-ava g">M.</span><span class="tx"><b>Plano completo · mensalidade</b><span>Pix · hoje, 09h14</span></span><span class="p-money">R$ 3.490</span><span class="p-tag green">Pago</span></div>
+                            <div class="p-row"><span class="p-ava g">M.</span><span class="tx"><b>Contrato anual · mensalidade</b><span>Pix · hoje, 09h14</span></span><span class="p-money">R$ 3.490</span><span class="p-tag green">Pago</span></div>
                             <div class="p-row"><span class="p-ava">J.</span><span class="tx"><b>Entrada do projeto</b><span>Cartão · ontem, 16h02</span></span><span class="p-money">R$ 7.500</span><span class="p-tag green">Pago</span></div>
                             <div class="p-row"><span class="p-ava v">C.</span><span class="tx"><b>Assinatura mensal</b><span>Boleto · vence em 2 dias</span></span><span class="p-money">R$ 1.890</span><span class="p-tag amber">Pendente</span></div>
-                            <div class="p-row"><span class="p-ava o">R.</span><span class="tx"><b>Mensalidade do plano completo</b><span>Pix · vence hoje</span></span><span class="p-money">R$ 2.490</span><span class="p-tag blue">Vence hoje</span></div>
+                            <div class="p-row"><span class="p-ava o">R.</span><span class="tx"><b>Mensalidade · contrato anual</b><span>Pix · vence hoje</span></span><span class="p-money">R$ 2.490</span><span class="p-tag blue">Vence hoje</span></div>
                           </div>
                         </div>
                       </div>
@@ -1781,7 +1792,7 @@
                 </article>
                 <article class="bcard">
                   <div class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 10h18M10 10v11"/></svg></div>
-                  <h3>Central de gestão da operação</h3>
+                  <h3>SINAI OS, a central da sua operação</h3>
                   <p>Entregamos uma plataforma completa e personalizada, com as áreas, os nomes e as etapas do seu negócio: clientes, agenda, financeiro e indicadores em um painel único, sem depender de aplicativos soltos.</p>
                   <ul>
                     <li>Todas as áreas na mesma base</li>
@@ -1813,7 +1824,7 @@
       <div class="sectors-top">
         <div class="sec-head sectors-head reveal">
           <span class="tag">Setores que atendemos</span>
-          <h2><span class="tline">Cada negócio é <span class="mark-text">único</span></span><span class="tline">Nossas soluções também,</span><span class="tline">moldamos à <span class="grad-text">sua necessidade!</span></span></h2>
+          <h2><span class="tline">Cada negócio é <span class="mark-text">único</span></span> <span class="tline">Nossas soluções também,</span> <span class="tline">moldamos à <span class="grad-text">sua necessidade!</span></span></h2>
           <p>Conhecemos os desafios de diferentes setores e adaptamos a inteligência artificial aos processos e necessidades de cada empresa.</p>
         </div>
       </div>
@@ -1980,7 +1991,7 @@
       <div class="contact-panel reveal">
         <div class="contact-grid">
           <div class="contact-copy">
-            <h2><span class="tline">Fale com</span><span class="tline">a nossa</span><span class="tline"><span class="mark-text">equipe</span></span></h2>
+            <h2><span class="tline">Fale com</span> <span class="tline">a nossa</span> <span class="tline"><span class="mark-text">equipe</span></span></h2>
             <p>Conte em poucas linhas onde a sua empresa perde tempo ou cliente. A nossa equipe lê, entende o cenário e volta com o próximo passo para colocar a IA trabalhando na sua operação.</p>
           </div>
 
@@ -2007,9 +2018,10 @@
             </div>
             <button class="btn btn-whats" type="submit" id="sendBtn">
               <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#fff" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.87 9.87 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2z"/><path fill="#0e7c66" transform="translate(5.76 5.76) scale(.52)" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-              Enviar mensagem
+              Enviar pelo WhatsApp
             </button>
-            <p class="form-fine" id="formFine" role="status"></p>
+            <div class="f-hp" aria-hidden="true"><label for="fSite">Site</label><input id="fSite" name="site" type="text" tabindex="-1" autocomplete="off" /></div>
+            <p class="form-fine" id="formFine" role="status">Seus dados ficam só com a SINAI, para a nossa equipe retornar o contato.</p>
           </form>
         </div>
       </div>
@@ -2448,7 +2460,7 @@
     function setOpen(open){
       area.classList.toggle('open', open);
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-      if(label) label.textContent = isPremium ? 'Sua central personalizada' : (open ? 'Fechar' : 'Saiba mais');
+      if(label) label.textContent = isPremium ? 'Conheça o SINAI OS' : (open ? 'Fechar' : 'Saiba mais');
       if(isPremium) toggle.setAttribute('aria-label', open ? 'Fechar sua central personalizada' : 'Abrir sua central personalizada');
       else if(title) toggle.setAttribute('aria-label', (open ? 'Fechar detalhes de ' : 'Saiba mais sobre ') + title.textContent.trim());
     }
@@ -2873,7 +2885,19 @@
     var fContato = document.getElementById('fContato');
     var fMsg = document.getElementById('fMsg');
     var formFine = document.getElementById('formFine');
-    var fineDefault = '';
+    var fSite = document.getElementById('fSite');
+    var fineDefault = formFine.textContent;
+    var LEAD_URL = 'https://ssogushxqojaxdttbwxu.supabase.co/functions/v1/lead-site';
+    // Guarda o contato no CRM da SINAI antes de abrir o WhatsApp. Não espera a
+    // resposta (keepalive): o WhatsApp abre na hora e o envio termina sozinho.
+    function saveLead(){
+      try {
+        fetch(LEAD_URL, { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ nome: fNome.value, empresa: fEmpresa.value, whatsapp: fContato.value,
+            mensagem: fMsg.value.trim() === fMsg.defaultValue.trim() ? '' : fMsg.value, site: fSite.value,
+            pagina: location.pathname + location.search }) }).catch(function(){});
+      } catch(e){}
+    }
     var fineTimer = null;
 
     function buildText(){
@@ -2892,6 +2916,7 @@
     form.addEventListener('submit', function(ev){
       ev.preventDefault();
       var text = buildText();
+      saveLead();
       var number = WHATSAPP_NUMBER.replace(/\D/g, '');
       if(number){
         window.open('https://wa.me/' + number + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
